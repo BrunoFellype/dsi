@@ -238,7 +238,7 @@ export function MapaCampus({ cursoUsuario, onIrParaPerfil }: MapaCampusProps) {
             // Sem internet o Leaflet não carrega: avisa o app para mostrar a mensagem de erro
             if (typeof L === 'undefined') {
               enviar({ tipo: 'erro' });
-              throw new Error('Leaflet indisponivel');
+              throw new Error('Leaflet indisponível');
             }
 
             const map = L.map('map', {

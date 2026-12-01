@@ -10,6 +10,7 @@ import { Cabecalho, Cartao, Icone, Secao, Selo, SeloFonte, Tela, Txt, Vazio } fr
 import { ConfirmarHorarios } from '@/components/confirmarHorarios';
 import { diasAte } from '@/lib/datas';
 import { textoPrazo } from '@/lib/horarios';
+import { fmt } from '@/lib/analise';
 import { useAstra } from '@/lib/store';
 import { useTheme } from '@/hooks/use-theme';
 
@@ -182,7 +183,7 @@ export default function Inicio() {
             titulo="Desempenho"
             texto={
               sigaa?.indices.find((i: any) => i.code === 'IRA')
-                ? `IRA ${sigaa.indices.find((i: any) => i.code === 'IRA')!.value.toFixed(1)} · notas e faltas`
+                ? `IRA ${fmt(sigaa.indices.find((i: any) => i.code === 'IRA')!.value)} · notas e faltas`
                 : 'Notas, faltas e pontos de atenção'
             }
             onPress={() => router.push('/desempenho')}

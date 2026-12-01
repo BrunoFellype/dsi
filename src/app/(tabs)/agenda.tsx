@@ -167,7 +167,7 @@ export default function Agenda() {
         <View style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.5)' }}>
           <Pressable style={{ flex: 1 }} onPress={() => setEditando(null)} />
           <Cartao style={{ backgroundColor: t.surface, borderTopLeftRadius: 20, borderTopRightRadius: 20, padding: 20, gap: 14 }}>
-            <Txt v="subtitulo">Editar Tarefa</Txt>
+            <Txt v="subtitulo">Editar tarefa</Txt>
             <Campo rotulo="Título" value={tituloEdicao} onChangeText={setTituloEdicao} />
             {(sigaa?.disciplinas ?? []).length > 0 ? (
               <Seletor
